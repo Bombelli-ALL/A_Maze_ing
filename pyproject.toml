@@ -1,0 +1,10 @@
+[project]
+name = "mazegen"
+version = "1.0.0"
+authors = [{ name="maboulai" },{ name="alerradi" }]
+description = "A Python maze generator that creates mazes and solves them."
+readme = "README.md"
+requires-python = ">=3.10"
+[tool.setuptools]
+packages = ["Maze", "Parsing_File", "display"]
+py-modules = ["mazegen"]
